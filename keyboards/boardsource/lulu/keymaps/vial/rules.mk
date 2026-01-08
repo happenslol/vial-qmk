@@ -3,10 +3,15 @@ VIAL_ENABLE = yes
 
 VIALRGB_ENABLE = yes
 
+ENCODER_ENABLE = yes
+ENCODER_MAP_ENABLE = yes
+
+MOUSEKEY_ENABLE = yes
+
 ifeq ($(strip $(CONVERT_TO)), )
     QMK_SETTINGS = no
     COMBO_ENABLE = no
-    MOUSEKEY_ENABLE = no
+    MOUSEKEY_ENABLE = yes
     TAP_DANCE_ENABLE = no
     SPACE_CADET_ENABLE = no
     GRAVE_ESC_ENABLE = no
