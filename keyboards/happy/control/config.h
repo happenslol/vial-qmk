@@ -1,0 +1,8 @@
+#pragma once
+
+#define PERMISSIVE_HOLD
+#define USB_SUSPEND_WAKEUP_DELAY 200
+
+#define TAPPING_TERM 100
+#define RETRO_TAPPING
+#define HOLD_ON_OTHER_KEY_PRESS

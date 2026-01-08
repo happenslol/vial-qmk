@@ -1,0 +1,7 @@
+#define VIAL_KEYBOARD_UID {0xCC, 0x8C, 0xD4, 0x2C, 0xF0, 0x63, 0x3F, 0xA6}
+
+// Escape + Enter
+#define VIAL_UNLOCK_COMBO_ROWS {0, 4}
+#define VIAL_UNLOCK_COMBO_COLS {0, 11}
+
+#define DYNAMIC_KEYMAP_LAYER_COUNT 8
